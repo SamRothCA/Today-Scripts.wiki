@@ -17,10 +17,10 @@ Here you will find a collection of example scripts which you might find useful w
  *Requires [Temperature Monitor 4.98](http://www.bresink.com/osx/LegacyProducts.html)*
 
  For Celcius, remove the `-f` flag in the first line.
-* [** Storage volume usage**](https://gist.github.com/SamRothCA/ebc9d9a2843c8f2feb68)
+* [**Storage volume usage**](https://gist.github.com/SamRothCA/ebc9d9a2843c8f2feb68)
 
  `/bin/bash`
-* [** Test if a server is online**](https://gist.github.com/SamRothCA/1537bf368e9a13b7aa5f)
+* [**Test if a server is online**](https://gist.github.com/SamRothCA/1537bf368e9a13b7aa5f)
 
  `/bin/bash`
 * [**Battery Status**](https://gist.github.com/SamRothCA/9ef8aabdf5862ffd8c03)
@@ -29,7 +29,7 @@ Here you will find a collection of example scripts which you might find useful w
 * **Current uptime**
 
  `/usr/bin/uptime`
-* **Clipboard contents**
+* **Current clipboard contents**
 
  `/usr/bin/pbpaste`
 
