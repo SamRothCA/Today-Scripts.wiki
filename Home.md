@@ -21,8 +21,8 @@ Here you will find a collection of example scripts which you might find useful w
 
 * [**Repo status**](https://gist.github.com/SamRothCA/d80effc02f19a014b604) - `/bin/bash`
 * [**Repo status with branch info**](https://gist.github.com/SamRothCA/084a490225ae861df655) - `/bin/bash`
-* [**Git last commit**](https://gist.github.com/SamRothCA/765862b74aa909b85eb0) - `/bin/bash`
-* [**Git status for repo currently open in Finder**](https://gist.github.com/SamRothCA/510bb65f54ecc7169e74) - `/bin/bash`
+* [**Last commit**](https://gist.github.com/SamRothCA/765862b74aa909b85eb0) - `/bin/bash`
+* [**Status for repo currently open in Finder**](https://gist.github.com/SamRothCA/510bb65f54ecc7169e74) - `/bin/bash`
 
 ###Other
 
