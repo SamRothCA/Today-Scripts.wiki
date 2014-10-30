@@ -1,0 +1,58 @@
+##Example Scripts
+
+Here you will find a collection of example scripts which you might find useful when run from Today Scripts.
+
+###System
+
+* [**Top five processes by memory usage**](https://gist.github.com/SamRothCA/b04f81897f48d0b1e36f)
+
+ `/bin/bash`
+* [**Top five processes by CPU usage**](https://gist.github.com/SamRothCA/c6abc2a617f8eb11d374)
+
+ `/bin/bash`
+* [**Temperature readings**](https://gist.github.com/SamRothCA/8dd389b6cd1286b09e4e)
+
+ `/bin/bash`
+
+ *Requires [Temperature Monitor 4.98](http://www.bresink.com/osx/LegacyProducts.html)*
+
+ For Celcius, remove the `-f` flag in the first line.
+* [** Storage volume usage**](https://gist.github.com/SamRothCA/ebc9d9a2843c8f2feb68)
+
+ `/bin/bash`
+* [** Test if a server is online**](https://gist.github.com/SamRothCA/1537bf368e9a13b7aa5f)
+
+ `/bin/bash`
+* [**Battery Status**](https://gist.github.com/SamRothCA/9ef8aabdf5862ffd8c03)
+
+ `/bin/bash`
+* **Current uptime**
+
+ `/usr/bin/uptime`
+* **Clipboard contents**
+
+ `/usr/bin/pbpaste`
+
+###Git
+
+* [**Repo status**](https://gist.github.com/SamRothCA/d80effc02f19a014b604)
+
+ `/bin/bash`
+* [**Repo status with branch info**](https://gist.github.com/SamRothCA/084a490225ae861df655)
+
+ `/bin/bash`
+* [**Git last commit**](https://gist.github.com/SamRothCA/765862b74aa909b85eb0)
+
+ `/bin/bash`
+* [** Git status for repo currently open in Finder**](https://gist.github.com/SamRothCA/510bb65f54ecc7169e74)
+
+ `/bin/bash`
+
+###Other
+
+* [**Quote Of The Day**](https://gist.github.com/SamRothCA/130b42fc52dfbc90c25f)
+
+ `/bin/bash`
+* [**Last 5 items from RSS feed**](https://gist.github.com/SamRothCA/2283d5c54ae7ec512942)
+
+ `/bin/bash`
