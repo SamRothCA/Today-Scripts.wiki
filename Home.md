@@ -14,6 +14,7 @@ Here you will find a collection of example scripts which you might find useful w
 * [**Storage volume usage**](https://gist.github.com/SamRothCA/ebc9d9a2843c8f2feb68) - `/bin/bash`
 * [**Test if a server is online**](https://gist.github.com/SamRothCA/1537bf368e9a13b7aa5f) - `/bin/bash`
 * [**Battery Status**](https://gist.github.com/SamRothCA/9ef8aabdf5862ffd8c03) - `/bin/bash`
+* **CPU/Fan/Battery Information via [iStats](https://github.com/Chris911/iStats)** - `/bin/bash`
 * **Current uptime** - `/usr/bin/uptime`
 * **Current clipboard contents** - `/usr/bin/pbpaste`
 
@@ -28,3 +29,4 @@ Here you will find a collection of example scripts which you might find useful w
 
 * [**Quote Of The Day**](https://gist.github.com/SamRothCA/130b42fc52dfbc90c25f) - `/bin/bash`
 * [**Last 5 items from RSS feed**](https://gist.github.com/SamRothCA/2283d5c54ae7ec512942) - `/bin/bash`
+* **Weather via [`nino`](https://github.com/drbunsen/nino)** - `bin/bash`
