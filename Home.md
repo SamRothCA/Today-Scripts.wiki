@@ -29,4 +29,5 @@ Here you will find a collection of example scripts which you might find useful w
 
 * [**Quote Of The Day**](https://gist.github.com/SamRothCA/130b42fc52dfbc90c25f) - `/bin/bash`
 * [**Last 5 items from RSS feed**](https://gist.github.com/SamRothCA/2283d5c54ae7ec512942) - `/bin/bash`
-* **Weather via [`nino`](https://github.com/drbunsen/nino)** - `bin/bash`
+* [**Weather via `nino`**](https://github.com/drbunsen/nino) - `bin/bash`
+* [**Spotify Status**](https://gist.github.com/anonymous/e626d2940fb9e4968212) - `/usr/bin/osascript`
