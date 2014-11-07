@@ -5,14 +5,14 @@ Here you will find a collection of example scripts which you might find useful w
 ###System
 
 * [**Top five processes by memory usage**](https://gist.github.com/SamRothCA/b04f81897f48d0b1e36f) - `/bin/bash`
-* [**Top five processes by CPU usage**](https://gist.github.com/SamRothCA/c6abc2a617f8eb11d374) - `/bin/bash`
+* [**Top five processes by CPU usage**](https://gist.github.com/sarcasticsimba/56f0611dcefe199afc7f) - `/bin/bash`
 * [**Temperature readings**](https://gist.github.com/SamRothCA/8dd389b6cd1286b09e4e) - `/bin/bash`
 
  *Requires [Temperature Monitor 4.98](http://www.bresink.com/osx/LegacyProducts.html)*
 
  For Celcius, remove the `-f` flag in the first line.
 * [**Storage volume usage**](https://gist.github.com/SamRothCA/ebc9d9a2843c8f2feb68) - `/bin/bash`
-* [**Battery Status**](https://gist.github.com/SamRothCA/9ef8aabdf5862ffd8c03) - `/bin/bash`
+* [**Battery Status**](https://gist.github.com/sarcasticsimba/dd13d9488ec1bd9cb26d) - `/bin/bash`
 * **CPU/Fan/Battery Information via [iStats](https://github.com/Chris911/iStats)** - `/bin/bash`
 * **Current uptime** - `/usr/bin/uptime`
 
