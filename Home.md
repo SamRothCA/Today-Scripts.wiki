@@ -41,6 +41,6 @@ You can use more than just Bash to pipe data into Today Scripts. The following e
 
 ![Tabular Data](https://dl.dropboxusercontent.com/u/832215/today-table.png)
 
--[**Get a random Jack Handey Quote**](https://gist.github.com/tkambler/15e4718178ce2aa64305)
+- [**Get a random Jack Handey Quote**](https://gist.github.com/tkambler/15e4718178ce2aa64305)
 
 > "I can picture in my mind a world without war, a world without hate. And I can picture us attacking that world, because they'd never expect it."
