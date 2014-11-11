@@ -32,3 +32,9 @@ Here you will find a collection of example scripts which you might find useful w
 * [**Weather via `nino`**](https://github.com/drbunsen/nino) - `bin/bash`
 * [**Spotify Status**](https://gist.github.com/anonymous/e626d2940fb9e4968212) - `/usr/bin/osascript`
 * [**ADB Connect over LAN**](https://gist.github.com/AndreasBackx/a910d11ad86be5e1154c) - `/bin/bash`
+
+###Node.js
+
+You can use more than just Bash to pipe data into Today Scripts. The following examples demonstrate how you can display output from [Node.js](http://nodejs.org) (JavaScript) scripts in Today Scripts.
+
+- [**Displaying Tabular Data**](https://gist.github.com/tkambler/5222d276f783def5ece8)
