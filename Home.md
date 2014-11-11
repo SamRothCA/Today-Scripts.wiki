@@ -31,3 +31,4 @@ Here you will find a collection of example scripts which you might find useful w
 * [**Last 5 items from RSS feed**](https://gist.github.com/SamRothCA/2283d5c54ae7ec512942) - `/bin/bash`
 * [**Weather via `nino`**](https://github.com/drbunsen/nino) - `bin/bash`
 * [**Spotify Status**](https://gist.github.com/anonymous/e626d2940fb9e4968212) - `/usr/bin/osascript`
+* [**ADB Connect over LAN**](https://gist.github.com/AndreasBackx/a910d11ad86be5e1154c) - `/bin/bash`
