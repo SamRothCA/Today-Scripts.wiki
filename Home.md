@@ -32,6 +32,7 @@ Here you will find a collection of example scripts which you might find useful w
 * [**Weather via `nino`**](https://github.com/drbunsen/nino) - `bin/bash`
 * [**Spotify Status**](https://gist.github.com/anonymous/e626d2940fb9e4968212) - `/usr/bin/osascript`
 * [**ADB Connect over LAN**](https://gist.github.com/AndreasBackx/a910d11ad86be5e1154c) - `/bin/bash`
+* [**Calendar for current month**](https://gist.github.com/SamRothCA/ae1541b61bf777a5918f) - `/bin/bash`
 
 ###Node.js
 
