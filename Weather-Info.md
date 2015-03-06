@@ -2,7 +2,7 @@ Via api.openweathermap.org and ruby. Running this requires ruby.
 `weather.rb`: 
      `require "json"
      require 'net/http'
-     url =  "http://api.openweathermap.org/data/2.5/weather?q=statesboro,us"
+     url =  "http://api.openweathermap.org/data/2.5/weather?q=_enter your city a comma and your country here_"
      resp = Net::HTTP.get_response(URI.parse(url))
      data = resp.body
      hash = JSON.parse(data)
