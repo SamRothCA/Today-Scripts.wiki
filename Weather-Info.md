@@ -1,4 +1,6 @@
 Via api.openweathermap.org and ruby. Running this requires ruby. 
+
+```
 `weather.rb`: 
      `require "json"
      require 'net/http'
@@ -20,6 +22,8 @@ Via api.openweathermap.org and ruby. Running this requires ruby.
      high = (highBase-273.15)*1.8000+32
      high = (high*10).ceil/10.0
      puts "Temperature: #{temp} Fahrenheit, Low: #{low}, High: #{high}"`
+```
+
 Save that and copy the file url. Then put this in the TodayScripts edit box:
 `ruby _insert your file url here_`
 Save and run to see the weather.
