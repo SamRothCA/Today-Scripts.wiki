@@ -2,11 +2,11 @@
 If you want archey to behave nicely in today scripts copy and paste the following in a file.
 In our example I will put it in /Users/Goat_user/Documents/archey (Goat_user is my default user).
 
-#+BEGIN_QUOTE
+#+BEGIN_EXAMPLE
 #!/bin/bash
 
 # System Variables
-user=$(whoami)\n
+user=$(whoami)
 hostname=$(hostname | sed 's/.local//g')
 distro="OS X $(sw_vers -productVersion)"
 kernel=$(uname)
@@ -83,14 +83,14 @@ $cpuText $cpu
 $memoryText $ram
 $diskText $disk
 "
-#+END_QUOTE
+#+END_EXAMPLE
 
 After, make the file executable by openning a terminal by going to the spotlight and type 'terminal'
 In there, I will make a file executable by typing:
 
-#+BEGIN_QUOTE
+#+BEGIN_EXAMPLE
 chmod +x /Users/Goat_user/Documents/archey
-#+END_QUOTE
+#+END_EXAMPLE
 
 Now, in today scripts, all you have to do is:
 Give it a Title
