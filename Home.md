@@ -15,6 +15,7 @@ Here you will find a collection of example scripts which you might find useful w
 * [**Battery Status**](https://gist.github.com/sarcasticsimba/dd13d9488ec1bd9cb26d) - `/bin/bash`
 * **CPU/Fan/Battery Information via [iStats](https://github.com/Chris911/iStats)** - `/bin/bash`
 * **Current uptime** - `/usr/bin/uptime`
+* [**Displaying Archey**](https://github.com/SamRothCA/Today-Scripts/wiki/Using-archey-with-Today-Scripts) - `/bin/bash`
 
 ###Git
 
