@@ -39,6 +39,7 @@ Here you will find a collection of example scripts which you might find useful w
 * [**Twitter Notifications**] (https://github.com/albxncom/twitter_notifications) - `/bin/bash`
 * [**Notepad from file**] (https://gist.github.com/gkrizek/b725348b41b182a67107) - `/bin/bash`
 * [**Notepad without file**] (https://gist.github.com/gkrizek/c3ed36ca4b7c551d7593) - `/bin/bash`
+* [**Get Public IP**] (https://gist.github.com/gkrizek/699f4b9a1ae6602ceda4) - `/bin/bash`
 
 ###Node.js
 
