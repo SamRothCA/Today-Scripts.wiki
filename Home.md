@@ -34,8 +34,8 @@ Here you will find a collection of example scripts which you might find useful w
 * [**Spotify Status**](https://gist.github.com/anonymous/e626d2940fb9e4968212) - `/usr/bin/osascript`
 * [**ADB Connect over LAN**](https://gist.github.com/AndreasBackx/a910d11ad86be5e1154c) - `/bin/bash`
 * [**Calendar for current month**](https://gist.github.com/SamRothCA/ae1541b61bf777a5918f) - `/bin/bash`
-* [**Weather Info**] (https://github.com/SamRothCA/Today-Scripts/wiki/Weather-Info) - `/bin/bash` and `ruby`
-* [**Stock Info**] (https://gist.github.com/demosthenesameliuslocke/2ef3ee69da4352f18adc) - `/bin/bash` and `ruby`
+* [**Weather Info**](https://github.com/SamRothCA/Today-Scripts/wiki/Weather-Info) - `/bin/bash` and `ruby`
+* [**Stock Info**](https://gist.github.com/demosthenesameliuslocke/2ef3ee69da4352f18adc) - `/bin/bash` and `ruby`
 * [**Twitter Notifications**](https://github.com/albxncom/twitter_notifications) - `/bin/bash`
 * [**Notepad from file**](https://gist.github.com/gkrizek/b725348b41b182a67107) - `/bin/bash`
 * [**Notepad without file**](https://gist.github.com/gkrizek/c3ed36ca4b7c551d7593) - `/bin/bash`
