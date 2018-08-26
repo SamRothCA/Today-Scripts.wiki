@@ -1,8 +1,8 @@
-##Example Scripts
+## Example Scripts
 
 Here you will find a collection of example scripts which you might find useful when run from Today Scripts.
 
-###System
+### System
 
 * [**Top five processes by memory usage**](https://gist.github.com/SamRothCA/b04f81897f48d0b1e36f) - `/bin/bash`
 * [**Top five processes by CPU usage**](https://gist.github.com/sarcasticsimba/56f0611dcefe199afc7f) - `/bin/bash`
@@ -17,14 +17,14 @@ Here you will find a collection of example scripts which you might find useful w
 * **Current uptime** - `/usr/bin/uptime`
 * [**Displaying Archey**](https://github.com/SamRothCA/Today-Scripts/wiki/Using-archey-with-Today-Scripts) - `/bin/bash`
 
-###Git
+### Git
 
 * [**Repo status**](https://gist.github.com/SamRothCA/d80effc02f19a014b604) - `/bin/bash`
 * [**Repo status with branch info**](https://gist.github.com/SamRothCA/084a490225ae861df655) - `/bin/bash`
 * [**Last commit**](https://gist.github.com/SamRothCA/765862b74aa909b85eb0) - `/bin/bash`
 * [**Status for repo currently open in Finder**](https://gist.github.com/SamRothCA/510bb65f54ecc7169e74) - `/bin/bash`
 
-###Other
+### Other
 
 * [**Test if a server is online**](https://gist.github.com/SamRothCA/1537bf368e9a13b7aa5f) - `/bin/bash`
 * **Current clipboard contents** - `/usr/bin/pbpaste`
@@ -36,12 +36,12 @@ Here you will find a collection of example scripts which you might find useful w
 * [**Calendar for current month**](https://gist.github.com/SamRothCA/ae1541b61bf777a5918f) - `/bin/bash`
 * [**Weather Info**] (https://github.com/SamRothCA/Today-Scripts/wiki/Weather-Info) - `/bin/bash` and `ruby`
 * [**Stock Info**] (https://gist.github.com/demosthenesameliuslocke/2ef3ee69da4352f18adc) - `/bin/bash` and `ruby`
-* [**Twitter Notifications**] (https://github.com/albxncom/twitter_notifications) - `/bin/bash`
-* [**Notepad from file**] (https://gist.github.com/gkrizek/b725348b41b182a67107) - `/bin/bash`
-* [**Notepad without file**] (https://gist.github.com/gkrizek/c3ed36ca4b7c551d7593) - `/bin/bash`
-* [**Get Public IP**] (https://gist.github.com/gkrizek/699f4b9a1ae6602ceda4) - `/bin/bash`
+* [**Twitter Notifications**](https://github.com/albxncom/twitter_notifications) - `/bin/bash`
+* [**Notepad from file**](https://gist.github.com/gkrizek/b725348b41b182a67107) - `/bin/bash`
+* [**Notepad without file**](https://gist.github.com/gkrizek/c3ed36ca4b7c551d7593) - `/bin/bash`
+* [**Get Public IP**](https://gist.github.com/gkrizek/699f4b9a1ae6602ceda4) - `/bin/bash`
 
-###Node.js
+### Node.js
 
 You can use more than just Bash to pipe data into Today Scripts. The following examples demonstrate how you can display output from [Node.js](http://nodejs.org) (JavaScript) in Today Scripts.
 
